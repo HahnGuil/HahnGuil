@@ -22,6 +22,13 @@ Welcome to my GitHub profile! I'm a passionate **Back-end Developer** who loves 
 📦 [SMbuilding](https://github.com/HahnGuil/smbuilding): A small API to help syndicators manage condominium documents  
 ♟️ [Chessboard](https://github.com/HahnGuil/tabuleiroXadrez): A small chessboard to help you understand OOP concepts
 
+### ⚽ Toxic Bet – World Cup 2026 Betting Pool
+
+A full-stack application built for the 2026 FIFA World Cup, allowing friends to create and join football prediction pools, place bets, follow matches in real time, and compete through dynamic odds and score calculation.
+
+- 🔧 [**Backend API**](https://github.com/HahnGuil/toxic-bet): Built with Java 21 and Spring Boot, using Spring WebFlux and reactive programming. It uses R2DBC with PostgreSQL, Server-Sent Events (SSE) for real-time match updates, Kafka for event-driven user synchronization, and Spring Security with JWT authentication.
+- 📱 [**Frontend PWA**](https://github.com/HahnGuil/toxic-bet-fe): Built with Angular 21 and TypeScript as an installable Progressive Web App (PWA), designed for a mobile-friendly experience across devices. It uses RxJS, Angular Service Workers, and server-side rendering (SSR) with an Express server.
+
 ---
 
 ## 📊 GitHub Stats
